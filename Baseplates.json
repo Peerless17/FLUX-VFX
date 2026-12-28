@@ -1,0 +1,97 @@
+{
+  "Detailed": [
+    {
+      "name": "Detail 1",
+      "textureId": "16848415109"
+    },
+    {
+      "name": "Detailed 2",
+      "textureId": "17081440694"
+    },
+    {
+      "name": "Detailed 3",
+      "textureId": "17351608926"
+    },
+    {
+      "name": "Detailed 4",
+      "textureId": "93709622543059"
+    },
+    {
+      "name": "Detailed 5",
+      "textureId": "144460897"
+    }
+  ],
+  "Grid": [
+    {
+      "name": "Grid 1",
+      "textureId": "7850797508"
+    },
+    {
+      "name": "Grid 2",
+      "textureId": "7850797508"
+    },
+    {
+      "name": "Grid 3",
+      "textureId": "7850793317"
+    },
+    {
+      "name": "Grid 4",
+      "textureId": "7850786072"
+    },
+    {
+      "name": "Grid 5",
+      "textureId": "7850765439"
+    },
+    {
+      "name": "Grid 6",
+      "textureId": "7850739849"
+    },
+    {
+      "name": "Grid 7",
+      "textureId": "7850725254"
+    },
+    {
+      "name": "Grid 8",
+      "textureId": "6568035904"
+    },
+    {
+      "name": "Grid 9",
+      "textureId": "96366335742063"
+    }
+  ],
+  "Simple": [
+    {
+      "name": "Simple 1",
+      "textureId": "15723135278"
+    },
+    {
+      "name": "Simple 2",
+      "textureId": "6589914768"
+    },
+    {
+      "name": "Classic 1",
+      "textureId": "123768446937002"
+    },
+    {
+      "name": "Chess 1",
+      "textureId": "6882878970"
+    },
+    {
+      "name": "Chess 2",
+      "textureId": "7850809345"
+    },
+    {
+      "name": "Chess 3",
+      "textureId": "7850804397"
+    },
+    {
+      "name": "Pixel 1",
+      "textureId": "6248380483"
+    },
+    {
+      "name": "Pixel 2",
+      "textureId": "9648609458"
+    }
+  ],
+  "Custom": []
+}

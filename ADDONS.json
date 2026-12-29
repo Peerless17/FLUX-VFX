@@ -1,1 +1,199 @@
-
+{
+  "version": "1.0",
+  "addons": [
+    {
+      "id": "cyber_pack",
+      "name": "Starter Cyber Pack",
+      "author": "FLUX Community",
+      "version": "1.0.0",
+      "category": "Presets",
+      "rating": 4.9,
+      "downloads": 1280,
+      "created": 1798400000,
+      "tags": ["theme", "neon", "grid", "page"],
+      "description": "Adds the Cyber Mint palette, Neon Grid Lab preset, and a starter Cyber Studio addon page.",
+      "themes": [
+        { "name": "Cyber Mint", "panel": "#0d161b", "text": "#e4fff9", "accent": "#2cf6d8", "shade": 30, "angle": 110, "tint": 22 }
+      ],
+      "envPresets": [
+        { "name": "Neon Grid Lab", "lighting": "Neon City", "baseplateColor": "#121826", "baseplateTransparency": 0.05, "baseplateSize": 256 }
+      ],
+      "pages": [
+        {
+          "id": "cyber_studio",
+          "title": "Cyber Studio",
+          "icon": "sparkle",
+          "description": "Starter custom page added by Starter Cyber Pack. Addons can register full custom pages right in the Mods sidebar!",
+          "buttons": [
+            { "label": "Spawn Neon Sparks", "preset": "Sparks", "color": "#2cf6d8" },
+            { "label": "Spawn Cyber Beam", "preset": "Beam", "color": "#2cf6d8" },
+            { "label": "Apply Neon Grid Lab", "envPreset": "Neon Grid Lab" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hollow_purple_kit",
+      "name": "Hollow Purple Theme Kit",
+      "author": "Peerless",
+      "version": "1.1.0",
+      "category": "Interface",
+      "rating": 4.8,
+      "downloads": 940,
+      "created": 1798450000,
+      "tags": ["theme", "purple", "anime", "page"],
+      "description": "Deep anime-arena violet theme, Purple Dimension preset, and Hollow Purple quick-launch page.",
+      "themes": [
+        { "name": "Hollow Domain", "panel": "#120b20", "text": "#f2e8ff", "accent": "#b366ff", "shade": 36, "angle": 120, "tint": 26 }
+      ],
+      "envPresets": [
+        { "name": "Hollow Arena", "lighting": "Purple Dimension", "baseplateColor": "#1d1530", "baseplateTransparency": 0.05, "baseplateSize": 320 }
+      ],
+      "pages": [
+        {
+          "id": "hollow_lab",
+          "title": "Hollow Lab",
+          "icon": "picker",
+          "description": "Quick-spawn purple energy VFX and domain lighting.",
+          "buttons": [
+            { "label": "Spawn Purple Shockwave", "preset": "Shockwave", "color": "#b366ff" },
+            { "label": "Run Domain FX", "fxCat": "Lighting", "fxPreset": "Purple Domain Hold" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "crimson_studio",
+      "name": "Crimson Impact Suite",
+      "author": "FLUX Lab",
+      "version": "1.0.2",
+      "category": "Effects",
+      "rating": 4.7,
+      "downloads": 720,
+      "created": 1798470000,
+      "tags": ["red", "dark", "combat"],
+      "description": "High-contrast crimson combat theme paired with a Cinematic Red arena preset.",
+      "themes": [
+        { "name": "Crimson Edge", "panel": "#1b0d12", "text": "#ffeef2", "accent": "#ff4b6b", "shade": 34, "angle": 125, "tint": 24 }
+      ],
+      "envPresets": [
+        { "name": "Crimson Dojo", "lighting": "Cinematic Red", "baseplateColor": "#241216", "baseplateTransparency": 0, "baseplateSize": 256 }
+      ]
+    },
+    {
+      "id": "solar_workflow",
+      "name": "Solar Showcase Pack",
+      "author": "VFXDevs",
+      "version": "1.0.0",
+      "category": "Workflow",
+      "rating": 4.6,
+      "downloads": 510,
+      "created": 1798420000,
+      "tags": ["gold", "lighting", "showcase"],
+      "description": "Warm golden UI palette and a clean Anime Arena showcase environment.",
+      "themes": [
+        { "name": "Solar Gold", "panel": "#1b140d", "text": "#fff4e2", "accent": "#ffb84d", "shade": 30, "angle": 90, "tint": 20 }
+      ],
+      "envPresets": [
+        { "name": "Solar Arena", "lighting": "Anime Arena", "baseplateColor": "#2b241c", "baseplateTransparency": 0, "baseplateSize": 256 }
+      ]
+    },
+    {
+      "id": "blueprint_tools",
+      "name": "Blueprint Utility Skin",
+      "author": "StudioOps",
+      "version": "1.0.0",
+      "category": "Tools",
+      "rating": 4.5,
+      "downloads": 430,
+      "created": 1798380000,
+      "tags": ["blue", "minimal", "grid"],
+      "description": "Crisp blueprint-blue interface theme tuned for technical VFX debugging.",
+      "themes": [
+        { "name": "Blueprint Blue", "panel": "#0d1a2c", "text": "#e6f2ff", "accent": "#4da3ff", "shade": 26, "angle": 90, "tint": 18 }
+      ]
+    },
+    {
+      "id": "sakura_fun",
+      "name": "Sakura Petal Pack",
+      "author": "FLUX Community",
+      "version": "1.0.0",
+      "category": "Fun",
+      "rating": 4.9,
+      "downloads": 680,
+      "created": 1798490000,
+      "tags": ["pastel", "pink", "light"],
+      "description": "Bright sakura theme for stylized daytime VFX creation and showcase screenshots.",
+      "themes": [
+        { "name": "Sakura Soft", "panel": "#fff3f8", "text": "#3b2330", "accent": "#e05c94", "shade": 10, "angle": 90, "tint": 16 }
+      ]
+    }
+  ],
+  "vfx": [
+    {
+      "id": "vfx_lavender_shock",
+      "name": "Lavender Shockwave",
+      "author": "FLUX Lab",
+      "version": "1.0.0",
+      "category": "VFX",
+      "rating": 4.9,
+      "downloads": 860,
+      "tags": ["shockwave", "burst", "purple"],
+      "description": "Crisp expanding lavender shockwave burst ready to emit on any Part or Attachment.",
+      "presetKind": "Shockwave",
+      "color": "#cbb4f8"
+    },
+    {
+      "id": "vfx_impact_sparks",
+      "name": "Anime Hit Sparks",
+      "author": "FLUX Community",
+      "version": "1.0.0",
+      "category": "VFX",
+      "rating": 4.8,
+      "downloads": 740,
+      "tags": ["sparks", "hit", "combat"],
+      "description": "High-velocity directional spark shower tuned for sword clashes & impacts.",
+      "presetKind": "Sparks",
+      "color": "#ffd166"
+    },
+    {
+      "id": "vfx_crimson_beam",
+      "name": "Crimson Energy Beam",
+      "author": "Peerless",
+      "version": "1.0.0",
+      "category": "VFX",
+      "rating": 4.8,
+      "downloads": 690,
+      "tags": ["beam", "red", "laser"],
+      "description": "Dual-attachment neon crimson energy beam with smooth face-camera glow.",
+      "presetKind": "Beam",
+      "color": "#ff4d6d"
+    },
+    {
+      "id": "vfx_frost_smoke",
+      "name": "Frost Mist Plume",
+      "author": "FLUX Lab",
+      "version": "1.0.0",
+      "category": "VFX",
+      "rating": 4.7,
+      "downloads": 520,
+      "tags": ["smoke", "frost", "ambient"],
+      "description": "Soft cyan mist & billowing ice smoke ideal for domain or charging auras.",
+      "presetKind": "Smoke",
+      "color": "#6ae6c8"
+    },
+    {
+      "id": "vfx_ribbon_trail",
+      "name": "Neon Slash Trail",
+      "author": "FLUX Community",
+      "version": "1.0.0",
+      "category": "VFX",
+      "rating": 4.9,
+      "downloads": 910,
+      "tags": ["trail", "slash", "sword"],
+      "description": "Clean fading weapon swing ribbon trail ready to parent to blades or fists.",
+      "presetKind": "Trail",
+      "color": "#8fb3ff"
+    }
+  ]
+}

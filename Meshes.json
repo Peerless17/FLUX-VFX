@@ -1,0 +1,1273 @@
+{
+  "Version": "1.2",
+  "Mesh_Textures": {
+    "Textures": {},
+    "Flipbooks": {}
+  },
+  "Meshes": {
+    "Thick Tornado": {
+      "Tags": [
+        "Swirls"
+      ],
+      "MeshId": "rbxassetid://5922912225",
+      "TextureId": "",
+      "Size": "3.251094102859497, 1.5018274784088135, 3.3510637283325195"
+    },
+    "Lines": {
+      "Tags": [
+        "Other"
+      ],
+      "MeshId": "rbxassetid://4313235782",
+      "TextureId": "",
+      "Size": "6.024669170379639, 6.655494213104248, 6.024670124053955"
+    },
+    "Flattened Shockwave": {
+      "Tags": [
+        "Shockwave"
+      ],
+      "MeshId": "rbxassetid://5922911630",
+      "TextureId": "",
+      "Size": "6.592258453369141, 0.9772180914878845, 6.323332786560059"
+    },
+    "Effect Sphere": {
+      "Tags": [
+        "Spheres"
+      ],
+      "MeshId": "rbxassetid://4933939180",
+      "TextureId": "",
+      "Size": "10, 10, 10"
+    },
+    "Shockwaves": {
+      "Tags": [
+        "Shockwave"
+      ],
+      "MeshId": "rbxassetid://4558726590",
+      "TextureId": "",
+      "Size": "5, 1, 5"
+    },
+    "Inside Out Ring": {
+      "Tags": [
+        "Other"
+      ],
+      "MeshId": "rbxassetid://750305703",
+      "TextureId": "",
+      "Size": "5, 0.40999990701675415, 5"
+    },
+    "Jagged Four Sided Shockwave": {
+      "Tags": [
+        "Shockwave"
+      ],
+      "MeshId": "rbxassetid://1726537151",
+      "TextureId": "",
+      "Size": "10, 1, 10"
+    },
+    "Cartoon Explosion": {
+      "Tags": [
+        "Shockwave"
+      ],
+      "MeshId": "rbxassetid://5139788213",
+      "TextureId": "",
+      "Size": "10, 10, 10"
+    },
+    "Star": {
+      "Tags": [
+        "Other"
+      ],
+      "MeshId": "rbxassetid://4886514859",
+      "TextureId": "",
+      "Size": "9.87386703491211, 9.87386703491211, 9.87386703491211"
+    },
+    "X Shockwave": {
+      "Tags": [
+        "Shockwave"
+      ],
+      "MeshId": "rbxassetid://4313391641",
+      "TextureId": "",
+      "Size": "10, 10, 10"
+    },
+    "Wind Details": {
+      "Tags": [
+        "Wind"
+      ],
+      "MeshId": "rbxassetid://4681227436",
+      "TextureId": "",
+      "Size": "10, 4.759999752044678, 10"
+    },
+    "Explosion Wind Thicker": {
+      "Tags": [
+        "Spheres"
+      ],
+      "MeshId": "rbxassetid://6553023590",
+      "TextureId": "",
+      "Size": "5.579999923706055, 5.6378679275512695, 5.619999885559082"
+    },
+    "Textured Wind Shockwave": {
+      "Tags": [
+        "Shockwave"
+      ],
+      "MeshId": "rbxassetid://6120788966",
+      "TextureId": "rbxassetid://6120789019",
+      "Size": "5, 1.2999992370605469, 5"
+    },
+    "Cartoon Explosion 3": {
+      "Tags": [
+        "Shockwave"
+      ],
+      "MeshId": "rbxassetid://1095708",
+      "TextureId": "",
+      "Size": "1.3000049591064453, 0.6957175135612488, 0.8479294776916504"
+    },
+    "Inside Out Tornado": {
+      "Tags": [
+        "Swirls"
+      ],
+      "MeshId": "rbxassetid://6494560271",
+      "TextureId": "",
+      "Size": "11.756332397460938, 8.833869934082031, 14.025833129882812"
+    },
+    "Cartoony Shockwave": {
+      "Tags": [
+        "Shockwave"
+      ],
+      "MeshId": "rbxassetid://2689837482",
+      "TextureId": "",
+      "Size": "10.775063514709473, 2.2999958992004395, 10.504770278930664"
+    },
+    "Wind Whirl": {
+      "Tags": [
+        "Swirls"
+      ],
+      "MeshId": "rbxassetid://5188651386",
+      "TextureId": "",
+      "Size": "9.87386703491211, 9.87386703491211, 9.87386703491211"
+    },
+    "Wave Wind": {
+      "Tags": [
+        "Wind"
+      ],
+      "MeshId": "rbxassetid://6553049577",
+      "TextureId": "",
+      "Size": "4.831635475158691, 5.031311511993408, 5.112671375274658"
+    },
+    "Energy Swirl Sphere": {
+      "Tags": [
+        "Spheres"
+      ],
+      "MeshId": "rbxassetid://5747850601",
+      "TextureId": "",
+      "Size": "10, 10, 10"
+    },
+    "Spring": {
+      "Tags": [
+        "Swirls"
+      ],
+      "MeshId": "rbxassetid://16606212",
+      "TextureId": "",
+      "Size": "2.0037498474121094, 2.121570110321045, 3.42549991607666"
+    },
+    "X Shockwave 2": {
+      "Tags": [
+        "Shockwave"
+      ],
+      "MeshId": "rbxassetid://4313391641",
+      "TextureId": "",
+      "Size": "5.852515697479248, 5.966013431549072, 3.5222368240356445"
+    },
+    "Curved Wind Right": {
+      "Tags": [
+        "Wind"
+      ],
+      "MeshId": "rbxassetid://5697180926",
+      "TextureId": "",
+      "Size": "14.186454772949219, 6.393849849700928, 12.09716510772705"
+    },
+    "Tornado Details": {
+      "Tags": [
+        "Swirls"
+      ],
+      "MeshId": "rbxassetid://6071361028",
+      "TextureId": "",
+      "Size": "16.228042602539062, 16.483123779296875, 17.061704635620117"
+    },
+    "Long Shockwave": {
+      "Tags": [
+        "Swirls"
+      ],
+      "MeshId": "rbxassetid://5922651594",
+      "TextureId": "",
+      "Size": "21.40531349182129, 1.4937670230865479, 1.3452692031860352"
+    },
+    "Upwards Jagged Spike": {
+      "Tags": [
+        "Spikes"
+      ],
+      "MeshId": "rbxassetid://2689837482",
+      "TextureId": "",
+      "Size": "10, 10, 10"
+    },
+    "Botl Sparks 4": {
+      "Tags": [
+        "Lightning"
+      ],
+      "MeshId": "rbxassetid://5694662348",
+      "TextureId": "",
+      "Size": "24.775514602661133, 8.148809432983398, 7.742917537689209"
+    },
+    "Cone": {
+      "Tags": [
+        "Swirls"
+      ],
+      "MeshId": "rbxassetid://5926727048",
+      "TextureId": "",
+      "Size": "5.7191481590271, 9.309721946716309, 5.797664165496826"
+    },
+    "Textured Wind Ring": {
+      "Tags": [
+        "Wind"
+      ],
+      "MeshId": "rbxassetid://643098245",
+      "TextureId": "rbxassetid://643064975",
+      "Size": "5, 0.7200000286102295, 5"
+    },
+    "Thick Crescent Shockwave": {
+      "Tags": [
+        "Shockwave"
+      ],
+      "MeshId": "rbxassetid://881809484",
+      "TextureId": "",
+      "Size": "5, 5, 5"
+    },
+    "Shockwave": {
+      "Tags": [
+        "Shockwave"
+      ],
+      "MeshId": "rbxassetid://2788580235",
+      "TextureId": "",
+      "Size": "9.87386703491211, 0.9873867034912109, 9.87386703491211"
+    },
+    "Left Wind 2": {
+      "Tags": [
+        "Wind"
+      ],
+      "MeshId": "rbxassetid://5697180112",
+      "TextureId": "",
+      "Size": "17.503171920776367, 6.3948869705200195, 2.8651275634765625"
+    },
+    "Thicker Spiral Shockwave": {
+      "Tags": [
+        "Swirls"
+      ],
+      "MeshId": "rbxassetid://4313233873",
+      "TextureId": "",
+      "Size": "7.746608257293701, 6.116950511932373, 7.819809913635254"
+    },
+    "Four Sided Shockwave": {
+      "Tags": [
+        "Shockwave"
+      ],
+      "MeshId": "rbxassetid://1726537151",
+      "TextureId": "",
+      "Size": "3, 0.28999996185302734, 3"
+    },
+    "Sun Shockwave": {
+      "Tags": [
+        "Shockwave"
+      ],
+      "MeshId": "rbxassetid://863344136",
+      "TextureId": "",
+      "Size": "7, 0.10000000149011612, 7"
+    },
+    "Complex Flattened Spikes": {
+      "Tags": [
+        "Spikes"
+      ],
+      "MeshId": "rbxassetid://489415286",
+      "TextureId": "",
+      "Size": "5, 1, 5"
+    },
+    "Complex Shockwave": {
+      "Tags": [
+        "Shockwave"
+      ],
+      "MeshId": "rbxassetid://6026279643",
+      "TextureId": "",
+      "Size": "5.988863945007324, 0.5922378897666931, 6.124952793121338"
+    },
+    "Ground Spikes": {
+      "Tags": [
+        "Spikes"
+      ],
+      "MeshId": "rbxassetid://967645205",
+      "TextureId": "",
+      "Size": "9.87386703491211, 9.87386703491211, 9.87386703491211"
+    },
+    "Right Wind 2": {
+      "Tags": [
+        "Wind"
+      ],
+      "MeshId": "rbxassetid://5697180531",
+      "TextureId": "",
+      "Size": "17.503171920776367, 6.394887447357178, 2.8651256561279297"
+    },
+    "Blast": {
+      "Tags": [
+        "Other"
+      ],
+      "MeshId": "rbxassetid://452960473",
+      "TextureId": "",
+      "Size": "10, 10, 10"
+    },
+    "Inside Out Mesh": {
+      "Tags": [
+        "Spheres"
+      ],
+      "MeshId": "rbxassetid://3027924097",
+      "TextureId": "",
+      "Size": "9.87386703491211, 9.87386703491211, 9.87386703491211"
+    },
+    "Basic Shockwave": {
+      "Tags": [
+        "Shockwave"
+      ],
+      "MeshId": "rbxassetid://6026280687",
+      "TextureId": "",
+      "Size": "6.0890960693359375, 0.5951068997383118, 6.115328788757324"
+    },
+    "Inside Out Tornado 2": {
+      "Tags": [
+        "Swirls"
+      ],
+      "MeshId": "rbxassetid://6494560271",
+      "TextureId": "",
+      "Size": "2.1855850219726562, 5.612626075744629, 2.194912910461426"
+    },
+    "Smear": {
+      "Tags": [
+        "Other"
+      ],
+      "MeshId": "rbxassetid://5769820604",
+      "TextureId": "",
+      "Size": "6.117170333862305, 0.1196994036436081, 4.379683494567871"
+    },
+    "Blast 4": {
+      "Tags": [
+        "Other"
+      ],
+      "MeshId": "rbxassetid://437347603",
+      "TextureId": "",
+      "Size": "3.8399999141693115, 3.8399999141693115, 2.303999900817871"
+    },
+    "Jagged Crescent": {
+      "Tags": [
+        "Other"
+      ],
+      "MeshId": "rbxassetid://4901273127",
+      "TextureId": "",
+      "Size": "13.047536849975586, 3.3972630500793457, 9.657469749450684"
+    },
+    "Simple Flat Shockwave": {
+      "Tags": [
+        "Shockwave"
+      ],
+      "MeshId": "rbxassetid://4461104675",
+      "TextureId": "",
+      "Size": "9, 1.1059553623199463, 8.906673431396484"
+    },
+    "Spark 2": {
+      "Tags": [
+        "Lightning"
+      ],
+      "MeshId": "rbxassetid://6553130477",
+      "TextureId": "",
+      "Size": "5.4588494300842285, 4.96999979019165, 6.331347465515137"
+    },
+    "Inward Shockwave": {
+      "Tags": [
+        "Spheres"
+      ],
+      "MeshId": "rbxassetid://6220387416",
+      "TextureId": "",
+      "Size": "15.95810317993164, 18.100000381469727, 16.926990509033203"
+    },
+    "Thick Crescent": {
+      "Tags": [
+        "Other"
+      ],
+      "MeshId": "rbxassetid://4646047946",
+      "TextureId": "",
+      "Size": "0.920000433921814, 4, 2.179999828338623"
+    },
+    "Inverted Spike": {
+      "Tags": [
+        "Spikes"
+      ],
+      "MeshId": "rbxassetid://1826588507",
+      "TextureId": "",
+      "Size": "9.87386703491211, 9.87386703491211, 9.87386703491211"
+    },
+    "Thick Spiked Ball": {
+      "Tags": [
+        "Spheres"
+      ],
+      "MeshId": "rbxassetid://1254390558",
+      "TextureId": "",
+      "Size": "9.87386703491211, 9.87386703491211, 9.87386703491211"
+    },
+    "Empty Shockwave 2": {
+      "Tags": [
+        "Shockwave"
+      ],
+      "MeshId": "rbxassetid://6026280296",
+      "TextureId": "",
+      "Size": "5.95454740524292, 0.5839467644691467, 6.083468437194824"
+    },
+    "Simple Thick Spring": {
+      "Tags": [
+        "Swirls"
+      ],
+      "MeshId": "rbxassetid://1051557",
+      "TextureId": "",
+      "Size": "1.4069600105285645, 1.160099983215332, 1.341439962387085"
+    },
+    "Even Spikes": {
+      "Tags": [
+        "Spikes"
+      ],
+      "MeshId": "rbxassetid://2620058357",
+      "TextureId": "",
+      "Size": "9.87386703491211, 9.87386703491211, 9.87386703491211"
+    },
+    "Thick Tornado 2": {
+      "Tags": [
+        "Swirls"
+      ],
+      "MeshId": "rbxassetid://5922911934",
+      "TextureId": "",
+      "Size": "3.1160330772399902, 1.5018271207809448, 3.331244468688965"
+    },
+    "Jagged Slash": {
+      "Tags": [
+        "Other"
+      ],
+      "MeshId": "rbxassetid://2836527412",
+      "TextureId": "",
+      "Size": "8.918375968933105, 2.0069501399993896, 16.56084632873535"
+    },
+    "Lightning Bolt": {
+      "Tags": [
+        "Lightning"
+      ],
+      "MeshId": "rbxassetid://6553232712",
+      "TextureId": "",
+      "Size": "3.1219868659973145, 17.948226928710938, 3.576389789581299"
+    },
+    "Clay Ring": {
+      "Tags": [
+        "Other"
+      ],
+      "MeshId": "rbxassetid://471124075",
+      "TextureId": "",
+      "Size": "10, 1, 10"
+    },
+    "Simpler Flattened Spikes": {
+      "Tags": [
+        "Spikes"
+      ],
+      "MeshId": "rbxassetid://489415572",
+      "TextureId": "",
+      "Size": "5, 1, 5"
+    },
+    "Simple Shockwave": {
+      "Tags": [
+        "Shockwave"
+      ],
+      "MeshId": "rbxassetid://4124211540",
+      "TextureId": "",
+      "Size": "11.926179885864258, 2.975764751434326, 11.926177024841309"
+    },
+    "Energy Ball": {
+      "Tags": [
+        "Spheres"
+      ],
+      "MeshId": "rbxassetid://5703278366",
+      "TextureId": "",
+      "Size": "10, 10, 10"
+    },
+    "Layered Ring": {
+      "Tags": [
+        "Other"
+      ],
+      "MeshId": "rbxassetid://22543762",
+      "TextureId": "",
+      "Size": "1.2475700378417969, 0.1879809945821762, 1.2475600242614746"
+    },
+    "Detailed Energy": {
+      "Tags": [
+        "Shockwave"
+      ],
+      "MeshId": "rbxassetid://6553284529",
+      "TextureId": "",
+      "Size": "7.095599174499512, 2.039045810699463, 7.145146369934082"
+    },
+    "Detailed Cylinder": {
+      "Tags": [
+        "Swirls"
+      ],
+      "MeshId": "rbxassetid://4558726590",
+      "TextureId": "",
+      "Size": "10, 10, 10"
+    },
+    "Tunnel": {
+      "Tags": [
+        "Other"
+      ],
+      "MeshId": "rbxassetid://4901269283",
+      "TextureId": "",
+      "Size": "5.769448280334473, 15.41210651397705, 5.769448280334473"
+    },
+    "Inside Out Swirl": {
+      "Tags": [
+        "Swirls"
+      ],
+      "MeshId": "rbxassetid://4313233873",
+      "TextureId": "",
+      "Size": "10, 10, 10"
+    },
+    "Lightning Waves": {
+      "Tags": [
+        "Lightning"
+      ],
+      "MeshId": "rbxassetid://3375161112",
+      "TextureId": "",
+      "Size": "11.19994831085205, 5.599967002868652, 11.19994831085205"
+    },
+    "Dragon Head": {
+      "Tags": [
+        "Other"
+      ],
+      "MeshId": "rbxassetid://2548924123",
+      "TextureId": "",
+      "Size": "5.579161643981934, 4.916080474853516, 8.914600372314453"
+    },
+    "Upwards Thick Spike": {
+      "Tags": [
+        "Spikes"
+      ],
+      "MeshId": "rbxassetid://489415286",
+      "TextureId": "",
+      "Size": "10, 10, 10"
+    },
+    "Heavy Shockwave Sphere": {
+      "Tags": [
+        "Spheres"
+      ],
+      "MeshId": "rbxassetid://5703278366",
+      "TextureId": "",
+      "Size": "9.87386703491211, 9.87386703491211, 9.87386703491211"
+    },
+    "Empty Shockwave 4": {
+      "Tags": [
+        "Shockwave"
+      ],
+      "MeshId": "rbxassetid://6026281620",
+      "TextureId": "",
+      "Size": "5.868183612823486, 0.5918698310852051, 5.975091934204102"
+    },
+    "Spiked Ball": {
+      "Tags": [
+        "Spheres"
+      ],
+      "MeshId": "rbxassetid://1254390558",
+      "TextureId": "",
+      "Size": "10, 10, 10"
+    },
+    "Flattened Spikes": {
+      "Tags": [
+        "Spikes"
+      ],
+      "MeshId": "rbxassetid://489415447",
+      "TextureId": "",
+      "Size": "5, 1, 5"
+    },
+    "Upward Shockwave": {
+      "Tags": [
+        "Swirls"
+      ],
+      "MeshId": "rbxassetid://4681344912",
+      "TextureId": "",
+      "Size": "9.87386703491211, 9.87386703491211, 9.87386703491211"
+    },
+    "Windmill": {
+      "Tags": [
+        "Swirls"
+      ],
+      "MeshId": "rbxassetid://4646044301",
+      "TextureId": "",
+      "Size": "3, 3, 0.05000000074505806"
+    },
+    "Complex Spring": {
+      "Tags": [
+        "Swirls"
+      ],
+      "MeshId": "rbxassetid://4041733635",
+      "TextureId": "",
+      "Size": "5, 5.380001068115234, 5"
+    },
+    "Downward Spiral": {
+      "Tags": [
+        "Swirls"
+      ],
+      "MeshId": "rbxassetid://6494556524",
+      "TextureId": "",
+      "Size": "3.488165855407715, 2.995035171508789, 3.5326766967773438"
+    },
+    "Energy Wind Spiral": {
+      "Tags": [
+        "Swirls"
+      ],
+      "MeshId": "rbxassetid://6063634156",
+      "TextureId": "",
+      "Size": "10, 10, 10"
+    },
+    "Curved Wind Left": {
+      "Tags": [
+        "Wind"
+      ],
+      "MeshId": "rbxassetid://5697180395",
+      "TextureId": "",
+      "Size": "14.186454772949219, 6.3938493728637695, 12.09716510772705"
+    },
+    "Simple Ring": {
+      "Tags": [
+        "Other"
+      ],
+      "MeshId": "rbxassetid://4452526014",
+      "TextureId": "",
+      "Size": "6.399997234344482, 6.399997234344482, 0.16410285234451294"
+    },
+    "Long Spiral": {
+      "Tags": [
+        "Swirls"
+      ],
+      "MeshId": "rbxassetid://5922651425",
+      "TextureId": "",
+      "Size": "22.913253784179688, 2.364138126373291, 2.57161808013916"
+    },
+    "Cartoon Explosion 2": {
+      "Tags": [
+        "Shockwave"
+      ],
+      "MeshId": "rbxassetid://4933939707",
+      "TextureId": "",
+      "Size": "10, 10, 10"
+    },
+    "Lightning": {
+      "Tags": [
+        "Lightning"
+      ],
+      "MeshId": "rbxassetid://6071318588",
+      "TextureId": "",
+      "Size": "10.033496856689453, 33.57305145263672, 3.1698145866394043"
+    },
+    "Upwards Layered Spike": {
+      "Tags": [
+        "Spikes"
+      ],
+      "MeshId": "rbxassetid://92588061",
+      "TextureId": "",
+      "Size": "4.6562700271606445, 3.5725600719451904, 4.88769006729126"
+    },
+    "Thin Wind Circle": {
+      "Tags": [
+        "Wind"
+      ],
+      "MeshId": "rbxassetid://3454554153",
+      "TextureId": "",
+      "Size": "4.769999980926514, 0.42000001668930054, 4.769999980926514"
+    },
+    "Aligned Wind": {
+      "Tags": [
+        "Wind"
+      ],
+      "MeshId": "rbxassetid://5697179963",
+      "TextureId": "",
+      "Size": "17.503171920776367, 6.160971164703369, 0.05000000074505806"
+    },
+    "Bolt Sparks": {
+      "Tags": [
+        "Lightning"
+      ],
+      "MeshId": "rbxassetid://5694662348",
+      "TextureId": "",
+      "Size": "24.775514602661133, 8.148809432983398, 7.742917537689209"
+    },
+    "Upwards Spike": {
+      "Tags": [
+        "Spikes"
+      ],
+      "MeshId": "rbxassetid://4124211540",
+      "TextureId": "",
+      "Size": "10, 10, 10"
+    },
+    "Inside Out Spikes": {
+      "Tags": [
+        "Spikes"
+      ],
+      "MeshId": "rbxassetid://92588061",
+      "TextureId": "",
+      "Size": "4.6562700271606445, 3.5725600719451904, 4.88769006729126"
+    },
+    "Slash": {
+      "Tags": [
+        "Other"
+      ],
+      "MeshId": "rbxassetid://4572036304",
+      "TextureId": "",
+      "Size": "20.999996185302734, 0.9226522445678711, 7.719615936279297"
+    },
+    "Thick Whirl": {
+      "Tags": [
+        "Swirls"
+      ],
+      "MeshId": "rbxassetid://903178515",
+      "TextureId": "",
+      "Size": "5, 5, 5"
+    },
+    "Slanted Wind Right": {
+      "Tags": [
+        "Wind"
+      ],
+      "MeshId": "rbxassetid://5697180789",
+      "TextureId": "",
+      "Size": "17.511377334594727, 6.394791126251221, 5.876749515533447"
+    },
+    "Semi Shockwave": {
+      "Tags": [
+        "Shockwave"
+      ],
+      "MeshId": "rbxassetid://3354830324",
+      "TextureId": "",
+      "Size": "0.22999998927116394, 5, 5"
+    },
+    "Glitch Sphere 2": {
+      "Tags": [
+        "Spheres"
+      ],
+      "MeshId": "rbxassetid://6553021063",
+      "TextureId": "",
+      "Size": "5.312221527099609, 5.376218318939209, 5.375860214233398"
+    },
+    "Tornado": {
+      "Tags": [
+        "Swirls"
+      ],
+      "MeshId": "rbxassetid://5705014362",
+      "TextureId": "",
+      "Size": "9.87386703491211, 9.87386703491211, 9.87386703491211"
+    },
+    "Explosion Shockwave 2": {
+      "Tags": [
+        "Shockwave"
+      ],
+      "MeshId": "rbxassetid://5694662220",
+      "TextureId": "",
+      "Size": "12.493800163269043, 24.58829116821289, 12.606557846069336"
+    },
+    "Thick Explosion Sphere": {
+      "Tags": [
+        "Spheres"
+      ],
+      "MeshId": "rbxassetid://4933939521",
+      "TextureId": "",
+      "Size": "10, 10, 10"
+    },
+    "Wind Spiral Sphere": {
+      "Tags": [
+        "Spheres"
+      ],
+      "MeshId": "rbxassetid://6553177537",
+      "TextureId": "",
+      "Size": "5.233838081359863, 5.258763790130615, 5.258763790130615"
+    },
+    "Layered Tornado": {
+      "Tags": [
+        "Swirls"
+      ],
+      "MeshId": "rbxassetid://437326965",
+      "TextureId": "",
+      "Size": "5, 5, 5"
+    },
+    "Empty Shockwave 3": {
+      "Tags": [
+        "Shockwave"
+      ],
+      "MeshId": "rbxassetid://6026280813",
+      "TextureId": "",
+      "Size": "6.054167747497559, 0.5360502004623413, 6.190258026123047"
+    },
+    "Rough Shockwave": {
+      "Tags": [
+        "Shockwave"
+      ],
+      "MeshId": "rbxassetid://903888897",
+      "TextureId": "",
+      "Size": "8.414934158325195, 3.599292755126953, 9.598920822143555"
+    },
+    "Explosion Wind": {
+      "Tags": [
+        "Spheres"
+      ],
+      "MeshId": "rbxassetid://6553027596",
+      "TextureId": "",
+      "Size": "5.242733001708984, 5.284483909606934, 5.269532680511475"
+    },
+    "Curved Wind Upwards": {
+      "Tags": [
+        "Wind"
+      ],
+      "MeshId": "rbxassetid://2836527412",
+      "TextureId": "",
+      "Size": "10, 10, 10"
+    },
+    "Wind Sphere": {
+      "Tags": [
+        "Spheres"
+      ],
+      "MeshId": "rbxassetid://5703242100",
+      "TextureId": "",
+      "Size": "9.87386703491211, 9.87386703491211, 9.87386703491211"
+    },
+    "Bolt Sparks 3": {
+      "Tags": [
+        "Lightning"
+      ],
+      "MeshId": "rbxassetid://5694662639",
+      "TextureId": "",
+      "Size": "22.108280181884766, 3.4301819801330566, 2.812976598739624"
+    },
+    "Light Shockwave Sphere": {
+      "Tags": [
+        "Spheres"
+      ],
+      "MeshId": "rbxassetid://5703288879",
+      "TextureId": "",
+      "Size": "9.87386703491211, 9.87386703491211, 9.87386703491211"
+    },
+    "Tall Spiral": {
+      "Tags": [
+        "Swirls"
+      ],
+      "MeshId": "rbxassetid://6494549693",
+      "TextureId": "",
+      "Size": "4.019299030303955, 7.264890670776367, 4.031416893005371"
+    },
+    "High Res Sphere": {
+      "Tags": [
+        "Spheres"
+      ],
+      "MeshId": "rbxassetid://1886703108",
+      "TextureId": "",
+      "Size": "3, 3, 3"
+    },
+    "Energy Ring": {
+      "Tags": [
+        "Swirls"
+      ],
+      "MeshId": "rbxassetid://6494551359",
+      "TextureId": "",
+      "Size": "3.764284133911133, 0.7430030107498169, 3.7664451599121094"
+    },
+    "Glitch Sphere": {
+      "Tags": [
+        "Spheres"
+      ],
+      "MeshId": "rbxassetid://6553170677",
+      "TextureId": "",
+      "Size": "5.159509658813477, 5.5913777351379395, 5.158701419830322"
+    },
+    "Empty Tornado": {
+      "Tags": [
+        "Swirls"
+      ],
+      "MeshId": "rbxassetid://5922911757",
+      "TextureId": "",
+      "Size": "3.120589256286621, 1.5344126224517822, 3.480865478515625"
+    },
+    "Whirl": {
+      "Tags": [
+        "Swirls"
+      ],
+      "MeshId": "rbxassetid://2855431753",
+      "TextureId": "",
+      "Size": "5, 5, 5"
+    },
+    "Spark": {
+      "Tags": [
+        "Lightning"
+      ],
+      "MeshId": "rbxassetid://6553146627",
+      "TextureId": "",
+      "Size": "5.688290596008301, 3.8173635005950928, 6.565437316894531"
+    },
+    "Spikes": {
+      "Tags": [
+        "Spikes"
+      ],
+      "MeshId": "rbxassetid://2620058357",
+      "TextureId": "",
+      "Size": "10, 10, 10"
+    },
+    "Layered Swirl": {
+      "Tags": [
+        "Swirls"
+      ],
+      "MeshId": "rbxassetid://6494555988",
+      "TextureId": "",
+      "Size": "15.7857666015625, 5.041711807250977, 6.247851848602295"
+    },
+    "Right Wind": {
+      "Tags": [
+        "Wind"
+      ],
+      "MeshId": "rbxassetid://5697180650",
+      "TextureId": "",
+      "Size": "17.503171920776367, 6.394879341125488, 1.8953839540481567"
+    },
+    "Left Wind": {
+      "Tags": [
+        "Wind"
+      ],
+      "MeshId": "rbxassetid://5697179849",
+      "TextureId": "",
+      "Size": "17.503171920776367, 6.39487886428833, 1.8953839540481567"
+    },
+    "Thicker Spring": {
+      "Tags": [
+        "Swirls"
+      ],
+      "MeshId": "rbxassetid://4631767253",
+      "TextureId": "",
+      "Size": "10, 10, 10"
+    },
+    "Upwards Spiral": {
+      "Tags": [
+        "Swirls"
+      ],
+      "MeshId": "rbxassetid://5696416905",
+      "TextureId": "",
+      "Size": "10, 10, 10"
+    },
+    "Spiral": {
+      "Tags": [
+        "Swirls"
+      ],
+      "MeshId": "http://www.roblox.com/asset/?id=1051557",
+      "TextureId": "",
+      "Size": "10, 10, 10"
+    },
+    "Thick Spring": {
+      "Tags": [
+        "Swirls"
+      ],
+      "MeshId": "rbxassetid://4461104675",
+      "TextureId": "",
+      "Size": "10, 10, 10"
+    },
+    "Less Detailed Cylinder": {
+      "Tags": [
+        "Swirls"
+      ],
+      "MeshId": "rbxassetid://16606212",
+      "TextureId": "",
+      "Size": "2.0037498474121094, 2.121570110321045, 3.42549991607666"
+    },
+    "Upward Spiral 2": {
+      "Tags": [
+        "Swirls"
+      ],
+      "MeshId": "rbxassetid://6494548505",
+      "TextureId": "",
+      "Size": "10.2032470703125, 4.188548564910889, 10.069999694824219"
+    },
+    "Layered Jagged Shockwave": {
+      "Tags": [
+        "Shockwave"
+      ],
+      "MeshId": "rbxassetid://6494544988",
+      "TextureId": "",
+      "Size": "7.4640350341796875, 0.664602518081665, 7.459331512451172"
+    },
+    "Thick Shockwaves": {
+      "Tags": [
+        "Shockwave"
+      ],
+      "MeshId": "rbxassetid://6553119537",
+      "TextureId": "",
+      "Size": "9.26452350616455, 4.707517623901367, 8.201807022094727"
+    },
+    "Upwards Alternative Spike": {
+      "Tags": [
+        "Spikes"
+      ],
+      "MeshId": "rbxassetid://4316118084",
+      "TextureId": "",
+      "Size": "10, 10, 10"
+    },
+    "Basic Upwards Spikes": {
+      "Tags": [
+        "Spikes"
+      ],
+      "MeshId": "rbxassetid://4316118084",
+      "TextureId": "",
+      "Size": "5, 5, 5"
+    },
+    "Cylinder Spiral": {
+      "Tags": [
+        "Swirls"
+      ],
+      "MeshId": "rbxassetid://6063631009",
+      "TextureId": "",
+      "Size": "8.837838172912598, 5.256216049194336, 8.838129043579102"
+    },
+    "Twisted Wind": {
+      "Tags": [
+        "Swirls"
+      ],
+      "MeshId": "rbxassetid://6553151264",
+      "TextureId": "",
+      "Size": "6.502889633178711, 5.289732456207275, 5.471351146697998"
+    },
+    "Blast 2": {
+      "Tags": [
+        "Other"
+      ],
+      "MeshId": "rbxassetid://437347603",
+      "TextureId": "",
+      "Size": "10, 10, 10"
+    },
+    "Upwards Ball Swirl": {
+      "Tags": [
+        "Swirls"
+      ],
+      "MeshId": "rbxassetid://6553031952",
+      "TextureId": "",
+      "Size": "5.642020225524902, 7.355834007263184, 5.486276149749756"
+    },
+    "Leaf": {
+      "Tags": [
+        "Other"
+      ],
+      "MeshId": "rbxassetid://5129539702",
+      "TextureId": "",
+      "Size": "9.873905181884766, 4.936952590942383, 28.898399353027344"
+    },
+    "Speed Smears": {
+      "Tags": [
+        "Other"
+      ],
+      "MeshId": "rbxassetid://5769820098",
+      "TextureId": "",
+      "Size": "10.70121955871582, 0.11970058083534241, 10.24649429321289"
+    },
+    "Wind Circle": {
+      "Tags": [
+        "Wind"
+      ],
+      "MeshId": "rbxassetid://3454554153",
+      "TextureId": "",
+      "Size": "10, 1, 10"
+    },
+    "Three Sided Shockwave": {
+      "Tags": [
+        "Shockwave"
+      ],
+      "MeshId": "rbxassetid://1474874211",
+      "TextureId": "",
+      "Size": "5, 0.27000001072883606, 5"
+    },
+    "Bolt Sparks 2": {
+      "Tags": [
+        "Lightning"
+      ],
+      "MeshId": "rbxassetid://5694662480",
+      "TextureId": "",
+      "Size": "33.26506042480469, 6.936452388763428, 6.362579822540283"
+    },
+    "Upside Down Spiral": {
+      "Tags": [
+        "Swirls"
+      ],
+      "MeshId": "rbxassetid://5926727378",
+      "TextureId": "",
+      "Size": "4.259888648986816, 10.847984313964844, 4.534242153167725"
+    },
+    "Thick Floor": {
+      "Tags": [
+        "Spikes"
+      ],
+      "MeshId": "rbxassetid://2788580235",
+      "TextureId": "",
+      "Size": "10, 1, 10"
+    },
+    "Blast 3": {
+      "Tags": [
+        "Other"
+      ],
+      "MeshId": "rbxassetid://452960473",
+      "TextureId": "",
+      "Size": "10.887866973876953, 3.9046249389648438, 33.621826171875"
+    },
+    "Wind Details 2": {
+      "Tags": [
+        "Wind"
+      ],
+      "MeshId": "rbxassetid://2855431753",
+      "TextureId": "",
+      "Size": "10, 1, 10"
+    },
+    "Curling Spring": {
+      "Tags": [
+        "Swirls"
+      ],
+      "MeshId": "rbxassetid://903178515",
+      "TextureId": "",
+      "Size": "10, 10, 10"
+    },
+    "Energy Spiral": {
+      "Tags": [
+        "Swirls"
+      ],
+      "MeshId": "rbxassetid://6553036976",
+      "TextureId": "",
+      "Size": "4.567468643188477, 4.436716556549072, 7.5475873947143555"
+    },
+    "Uneven Upwards Burst": {
+      "Tags": [
+        "Shockwave"
+      ],
+      "MeshId": "rbxassetid://5139788115",
+      "TextureId": "",
+      "Size": "10, 10, 10"
+    },
+    "Big Windmill Spiral": {
+      "Tags": [
+        "Swirls"
+      ],
+      "MeshId": "rbxassetid://6494542261",
+      "TextureId": "",
+      "Size": "10.476287841796875, 1.701673984527588, 10.64153003692627"
+    },
+    "Thicker Three Sided Shockwave": {
+      "Tags": [
+        "Shockwave"
+      ],
+      "MeshId": "rbxassetid://1474874211",
+      "TextureId": "",
+      "Size": "10, 1, 10"
+    },
+    "Glitch": {
+      "Tags": [
+        "Other"
+      ],
+      "MeshId": "rbxassetid://6553110800",
+      "TextureId": "",
+      "Size": "4.989999771118164, 5.998955726623535, 5.509999752044678"
+    },
+    "Thin Detailed Cylinder": {
+      "Tags": [
+        "Swirls"
+      ],
+      "MeshId": "rbxassetid://6063631009",
+      "TextureId": "",
+      "Size": "10, 10, 10"
+    },
+    "Ring": {
+      "Tags": [
+        "Other"
+      ],
+      "MeshId": "rbxassetid://1851169338",
+      "TextureId": "",
+      "Size": "9.87386703491211, 0.9873867034912109, 9.87386703491211"
+    },
+    "Swirled Spiral": {
+      "Tags": [
+        "Swirls"
+      ],
+      "MeshId": "rbxassetid://5696416905",
+      "TextureId": "",
+      "Size": "8.96303653717041, 0.5839663147926331, 9.060079574584961"
+    },
+    "Thicker Ring": {
+      "Tags": [
+        "Other"
+      ],
+      "MeshId": "rbxassetid://471124075",
+      "TextureId": "",
+      "Size": "5, 1, 5"
+    },
+    "Dust": {
+      "Tags": [
+        "Other"
+      ],
+      "MeshId": "rbxassetid://6071299561",
+      "TextureId": "",
+      "Size": "13.36886215209961, 11.445517539978027, 13.317303657531738"
+    },
+    "Slanted Wind Left": {
+      "Tags": [
+        "Wind"
+      ],
+      "MeshId": "rbxassetid://5697180244",
+      "TextureId": "",
+      "Size": "17.511377334594727, 6.3947906494140625, 5.876749515533447"
+    },
+    "Reverse Tornado": {
+      "Tags": [
+        "Swirls"
+      ],
+      "MeshId": "rbxassetid://6494565695",
+      "TextureId": "",
+      "Size": "6.3092241287231445, 4.660181999206543, 6.30577278137207"
+    },
+    "Ground Energy Sphere": {
+      "Tags": [
+        "Spheres"
+      ],
+      "MeshId": "rbxassetid://6071327170",
+      "TextureId": "",
+      "Size": "10.686314582824707, 10.61539077758789, 10.483275413513184"
+    },
+    "Thick Circle": {
+      "Tags": [
+        "Wind"
+      ],
+      "MeshId": "rbxassetid://3354830324",
+      "TextureId": "",
+      "Size": "1, 10, 10"
+    },
+    "Light Wind": {
+      "Tags": [
+        "Wind"
+      ],
+      "MeshId": "rbxassetid://4681227436",
+      "TextureId": "",
+      "Size": "9.87386703491211, 9.87386703491211, 9.87386703491211"
+    },
+    "Empty Shockwave": {
+      "Tags": [
+        "Shockwave"
+      ],
+      "MeshId": "rbxassetid://6026279770",
+      "TextureId": "",
+      "Size": "5.94985818862915, 0.5912621021270752, 6.135590553283691"
+    },
+    "More Complex Shockwave": {
+      "Tags": [
+        "Shockwave"
+      ],
+      "MeshId": "rbxassetid://6026279375",
+      "TextureId": "",
+      "Size": "6.167740821838379, 0.5868489146232605, 6.073509693145752"
+    }
+  }
+}

@@ -93,5 +93,78 @@
       "textureId": "9648609458"
     }
   ],
-  "Custom": []
+  "Custom": [
+    {
+      "name": "Custom 1",
+      "textureId": "89024607079047"
+    },
+    {
+      "name": "Custom 2",
+      "textureId": "80535537978765"
+    },
+    {
+      "name": "Custom 3",
+      "textureId": "76872054270692"
+    },
+    {
+      "name": "Custom 4",
+      "textureId": "17894014300"
+    },
+    {
+      "name": "Custom 5",
+      "textureId": "97839492067944"
+    },
+    {
+      "name": "Custom 6",
+      "textureId": "18911854190"
+    },
+    {
+      "name": "Custom 7",
+      "textureId": "4968209945"
+    },
+    {
+      "name": "Custom 8",
+      "textureId": "111965669257993"
+    },
+    {
+      "name": "Custom 9",
+      "textureId": "15005379886"
+    },
+    {
+      "name": "Custom 10",
+      "textureId": "124891303909605"
+    },
+    {
+      "name": "Custom 11",
+      "textureId": "95446814783448"
+    },
+    {
+      "name": "Custom 12",
+      "textureId": "132953842184861"
+    },
+    {
+      "name": "Custom 13",
+      "textureId": "95734698761855"
+    },
+    {
+      "name": "Custom 14",
+      "textureId": "139942074551607"
+    },
+    {
+      "name": "Custom 15",
+      "textureId": "119833604955780"
+    },
+    {
+      "name": "Custom 16",
+      "textureId": "78084087050052"
+    },
+    {
+      "name": "Custom 17",
+      "textureId": "104021558068389"
+    },
+    {
+      "name": "Custom 18",
+      "textureId": "72571598499667"
+    }
+  ]
 }
